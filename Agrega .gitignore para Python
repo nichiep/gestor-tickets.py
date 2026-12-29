@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Datos del programa (cada usuario genera los suyos)
+tareas.json
+
+# Secretos y archivos del editor
+.env
+.vscode/
+.idea/

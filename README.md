@@ -3,7 +3,7 @@
 Aplicación de consola para registrar tickets o tareas, asignarles una prioridad y marcarlas como hechas.
 Los datos se guardan en un archivo JSON, así que no se pierden al cerrar el programa.
 Hecha con **Python**, sin librerías externas.
-
+ 
 ## Qué hace
 - **Ver tareas:** lista todas con su número, estado (✅ hecha / ❌ pendiente), título y prioridad.
 - **Agregar tarea:** pide el título y la prioridad (Baja / Media / Alta) y la guarda.
